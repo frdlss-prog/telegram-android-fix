@@ -9,6 +9,7 @@
 [![Android](https://img.shields.io/badge/Android-8.0%2B-3DDC84?logo=android&logoColor=white)](https://github.com/frdlss-prog/telegram-android-fix/releases/latest)
 [![Rust](https://img.shields.io/badge/Rust-orange?logo=rust&logoColor=white)](native/Cargo.toml)
 [![MIT](https://img.shields.io/badge/License-MIT-green)](LICENSE)
+[![VirusTotal](https://img.shields.io/badge/VirusTotal-0%2F55-29A36A)](https://www.virustotal.com/gui/file/7ee4ad256ca28aebfd47e2bf8fb36d4a5f1c756f1056dec42964a5fca4a33c6d)
 
 <img src="assets/screenshot.png" width="320" alt="Telegram Android Fix в работе">
 
@@ -67,6 +68,10 @@ Telegram → 127.0.0.1:1443 → Rust-прокси → дата-центры Tele
 <summary><b>Проверка скачанного APK</b></summary>
 
 Официальная сборка подписана ключом проекта. Android может запросить разрешение на установку APK из GitHub.
+
+**VirusTotal — 0/55 срабатываний.** Результат проверки APK v0.1.9 от 28.12.2026. [Открыть отчёт](https://www.virustotal.com/gui/file/7ee4ad256ca28aebfd47e2bf8fb36d4a5f1c756f1056dec42964a5fca4a33c6d).
+
+![Результат проверки Telegram Android Fix v0.1.9 на VirusTotal: 0 из 55](assets/virustotal.png)
 
 SHA-256 файла `telegram-android-fix.apk` версии **0.1.9**:
 
