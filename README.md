@@ -127,6 +127,6 @@ rustup target add aarch64-linux-android x86_64-linux-android
 
 ## Лицензия
 
-[MIT](LICENSE). Протокол и маршрутизация сверены с [Flowseal/tg-ws-proxy](https://github.com/Flowseal/tg-ws-proxy). Уведомления о лицензиях — [THIRD_PARTY_LICENSE](THIRD_PARTY_LICENSE) и [DEPENDENCY_LICENSES.txt](DEPENDENCY_LICENSES.txt).
+[MIT](LICENSE). Уведомления о лицензиях — [THIRD_PARTY_LICENSE](THIRD_PARTY_LICENSE) и [DEPENDENCY_LICENSES.txt](DEPENDENCY_LICENSES.txt).
 
 Если фикс помог, буду рад звезде на GitHub.
