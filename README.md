@@ -152,7 +152,7 @@ rustup target add aarch64-linux-android x86_64-linux-android
 
 ## ⚖️ Лицензия
 
-Независимый проект под [лицензией MIT](LICENSE). Уведомление о лицензии находится в [THIRD_PARTY_LICENSE](THIRD_PARTY_LICENSE). Лицензии зависимостей Rust собраны в [DEPENDENCY_LICENSES.txt](DEPENDENCY_LICENSES.txt).
+Независимый проект под [лицензией MIT](LICENSE). Протокол и маршрутизация сверены с открытым проектом [Flowseal/tg-ws-proxy](https://github.com/Flowseal/tg-ws-proxy), уведомление о лицензии находится в [THIRD_PARTY_LICENSE](THIRD_PARTY_LICENSE). Лицензии зависимостей Rust собраны в [DEPENDENCY_LICENSES.txt](DEPENDENCY_LICENSES.txt).
 
 [Telegram Desktop Fix](https://github.com/frdlss-prog/telegram-desktop-fix) — версия для Windows.
 
